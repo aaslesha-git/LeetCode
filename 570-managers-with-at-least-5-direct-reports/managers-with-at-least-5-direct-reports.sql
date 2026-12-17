@@ -1,0 +1,1 @@
+select name from Employee where id IN (select managerId FROM Employee group by managerId having count(*)>=5);
